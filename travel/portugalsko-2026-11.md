@@ -596,12 +596,13 @@ more zvládnu už len deti.
 
 *Ubytovanie aj auto máte vybavené.* Zostáva:
 
-1. ☐ **Lístky na MotoGP + parkovanie** na 20. a 21. 11.
-2. ☐ **Tee times na 9 jamiek** — napísať mailom, november je v Algarve golfová špička
-3. ☐ **Quinta da Regaleira** — časovaná vstupenka
-4. ☐ **Mosteiro dos Jerónimos** — vstupenka online
-5. ☐ **A Forja** v Lagose — rezervácia na 19:00
-6. ☐ Poprosiť Clube Porto Mós o **sprchu po check-oute** v sobotu 21. 11.
+1. ☐ **Dočerpať 250 € kreditu v GO Travel** — v poradí: batožina, potom golf
+2. ☐ **Lístky na MotoGP + parkovanie** na 20. a 21. 11.
+3. ☐ **Tee times na 9 jamiek** — napísať mailom, november je v Algarve golfová špička
+4. ☐ **Quinta da Regaleira** — časovaná vstupenka
+5. ☐ **Mosteiro dos Jerónimos** — vstupenka online
+6. ☐ **A Forja** v Lagose — rezervácia na 19:00
+7. ☐ Poprosiť Clube Porto Mós o **sprchu po check-oute** v sobotu 21. 11.
 
 ---
 
