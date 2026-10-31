@@ -31,8 +31,8 @@ Celkovo najazdíte cca **1 100–1 300 km**.
 
 ## Rezervácie
 
-Štyria na hotelových voucheroch, lety zvlášť. **Peter a chalani letia z Viedne spolu, Jana
-samostatne a pripojí sa 12. 11. v Lisabone.** Všetko predplatené cez GO Travel Slovakia —
+Štyria na hotelových voucheroch, lety zvlášť. **Jana letí o týždeň skôr a berie veľký kufor;
+Peter a chalani prilietajú z Viedne 12. 11. len s príručnou.** Všetko predplatené cez GO Travel Slovakia —
 na mieste sa platia už len extra veci. Núdzová linka **+421 2 3300 2664**.
 
 ### Lety — TAP Portugal, rezervácia 7W5Z26
@@ -48,9 +48,14 @@ na mieste sa platia už len extra veci. Núdzová linka **+421 2 3300 2664**.
 
 Letenky: TP/ETKT 047 5584286747–749.
 
-> **Batožina je 0 PC.** V cene nie je ani jeden kufor v podpalubí, len príručná. Pre troch
-> na desať dní to nestačí — dokupuje sa zvlášť a pri TAP-e je to lacnejšie vopred online než
-> na letisku. A definitívne to potvrdzuje, že **golfové palice si požičajte na mieste**.
+> **Batožinu dokupovať netreba.** Na letenke je **0 PC**, čo znamená nula kusov *v podpalubí* —
+> príručnej sa to netýka. Tarifa Economy Discount podľa oficiálneho cenníka TAP zahŕňa **jeden
+> príručný kus do 10 kg plus osobnú vec**, takže ruksak a osemkilová taška na osobu sa doň zmestia.
+> Veľký 23 kg kufor priváža Jana o týždeň skôr.
+>
+> Postrážte si rozmery (príručný kus ~55 × 40 × 20 cm, osobná vec 40 × 30 × 15 cm) a rátajte s tým,
+> že pri plnom A321neo vedia pri bráne časť kabínových tašiek poslať do podpalubia — doklady
+> a krehké veci majte v osobnej veci. A **golfové palice si požičajte na mieste**.
 
 > **Jana letí späť s vami**, takže noc v garáži P2 aj ranné odbavenie sú vo štyroch. Sedadlá
 > sklopte hneď po príchode, kým ste ešte pri sile.
@@ -596,8 +601,8 @@ more zvládnu už len deti.
 
 *Ubytovanie aj auto máte vybavené.* Zostáva:
 
-1. ☐ **Dočerpať 250 € kreditu v GO Travel** — v poradí: batožina, potom golf
-2. ☐ **Lístky na MotoGP + parkovanie** na 20. a 21. 11.
+1. ☐ **Dočerpať 250 € kreditu v GO Travel** — batožinu netreba, ide to celé na golf a ďalšie
+2. ☐ **Parkovací lístok na okruh** na 20. a 21. 11. — vstupenky už máte
 3. ☐ **Tee times na 9 jamiek** — napísať mailom, november je v Algarve golfová špička
 4. ☐ **Quinta da Regaleira** — časovaná vstupenka
 5. ☐ **Mosteiro dos Jerónimos** — vstupenka online
