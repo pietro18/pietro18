@@ -541,7 +541,12 @@ naraz veľkú časť trate.
   Najlepšie kopce: **T1** (po stúpaní za cieľovou rovinkou), **T3**, **T5** a **T13/14**
   (posledná zákruta pred rovinkou — tu sa predbieha)
 - Tribúny: **A / B** pri cieľovej rovinke (štart + boxová ulička), **Bancada Nascente**
-- Kúpte si **parkovací lístok** vopred, na mieste to je chaos
+- **Parkovanie je takmer všade zadarmo.** Platí sa len parkovisko pri hlavnej tribúne — a to
+  sa **nepredáva na mieste vôbec**, musí sa kúpiť online vopred, permit príde mailom hneď
+  po zaplatení. Ostatné parkoviská sú bezplatné a neoznačené, kto skôr príde.
+- **Zadarmo jazdí kyvadlová doprava z mariny v Lagose** a z Praia da Rocha priamo na okruh.
+  V piatok, keď auto na nič iné nepotrebujete, je to pohodlnejšie než hľadať miesto. Platilo to
+  v posledných rokoch, pre 2026 si to overte
 
 **Čo si vziať**
 
@@ -602,7 +607,7 @@ more zvládnu už len deti.
 *Ubytovanie aj auto máte vybavené.* Zostáva:
 
 1. ☐ **Dočerpať 250 € kreditu v GO Travel** — batožinu netreba, ide to celé na golf a ďalšie
-2. ☐ **Parkovací lístok na okruh** na 20. a 21. 11. — vstupenky už máte
+2. ☐ Overiť **kyvadlovú dopravu z mariny v Lagose** na okruh — parkovanie je tam inak zadarmo
 3. ☐ **Tee times na 9 jamiek** — napísať mailom, november je v Algarve golfová špička
 4. ☐ **Quinta da Regaleira** — časovaná vstupenka
 5. ☐ **Mosteiro dos Jerónimos** — vstupenka online
